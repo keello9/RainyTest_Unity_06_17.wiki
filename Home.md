@@ -18,6 +18,8 @@ Requires the raindrops flow along the real-time rotate direction of assets
 2.Shader - floor shader
    - Water ripple
    - Puddle
+![image](https://user-images.githubusercontent.com/50227522/62851045-6b15d080-bd17-11e9-9fcc-1663bba48212.png)
+![image](https://user-images.githubusercontent.com/50227522/62851100-98fb1500-bd17-11e9-84f5-40cc2b25bb60.png)
 
 3.Shader - realtime raining shader mapping to assets
    - Shader: camera rander texture transfer to Normal texture, blend with base normal
